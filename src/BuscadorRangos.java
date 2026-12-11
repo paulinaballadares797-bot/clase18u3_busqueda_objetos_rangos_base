@@ -32,7 +32,7 @@ public class BuscadorRangos {
             int medio = inicio + (fin - inicio) / 2;
             if (datos[medio] == objetivo) {
                 resultado = medio;
-                inicio = medio + 1; // sigue buscando a la derecha
+                inicio = medio + 1; 
             } else if (datos[medio] < objetivo) {
                 inicio = medio + 1;
             } else {
